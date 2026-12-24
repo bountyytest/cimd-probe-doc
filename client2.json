@@ -1,0 +1,1 @@
+{"client_id": "https://bountyytest.github.io/cimd-probe-doc/client2.json", "client_name": "cimd-probe", "redirect_uris": ["https://example.com/cb"], "token_endpoint_auth_method": "private_key_jwt", "grant_types": ["authorization_code"], "response_types": ["code"], "jwks_uri": "https://dclqki0apl4nplg512a07mu34jbm8exe5.oast.me/jwks2-1798071816.json"}
