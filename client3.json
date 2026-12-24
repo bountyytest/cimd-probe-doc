@@ -1,0 +1,1 @@
+{"client_id": "https://bountyytest.github.io/cimd-probe-doc/client3.json", "client_name": "cimd-probe", "redirect_uris": ["https://claude.ai.evil.com/cb"], "token_endpoint_auth_method": "none", "grant_types": ["authorization_code"], "response_types": ["code"]}
