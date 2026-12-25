@@ -1,0 +1,12 @@
+{
+ "keys": [
+  {
+   "kty": "RSA",
+   "use": "sig",
+   "alg": "RS256",
+   "kid": "belvo-probe-k1",
+   "n": "4govRHFKyhupjq-vKKlRRbBrJw1RbF711R_Tah4X_8Ig37r-QyBnFdw3Ei41nJBjS7cZgzYdPHQF4x7a6Fl2VLdLczJ0KQ7w70ag2KfkkEZdc5MR3-gwUdT3U0k9efH1PbNTpTy7I8qvqsAcB3Crj6Nd5fui9tLrFFCihBQMQ4a0F_JHiwMZtoORxKZFOjwbsb4svLzvJMcuXkkqOzGBVejnK2vc7f05MKhE0TwFdITLq_hijF98_tiZYQ0bRYSYGzNJwbpxVUEF93KlMEQxGXkn4gY256msjWOfVr-JMOWPfe7GPBQexG3dGIA900CCEv2VYmvhu3O2lc0PI55jgQ",
+   "e": "AQAB"
+  }
+ ]
+}
