@@ -1,0 +1,15 @@
+{
+ "client_id": "https://bountyytest.github.io/cimd-probe-doc/belvo-client.json",
+ "client_name": "belvo-mcp-bugbounty-probe",
+ "redirect_uris": [
+  "http://127.0.0.1:8899/callback"
+ ],
+ "token_endpoint_auth_method": "none",
+ "grant_types": [
+  "authorization_code",
+  "refresh_token"
+ ],
+ "response_types": [
+  "code"
+ ]
+}
