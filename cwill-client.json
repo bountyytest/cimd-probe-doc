@@ -11,5 +11,8 @@
  ],
  "response_types": [
   "code"
- ]
+ ],
+ "verified": true,
+ "is_verified": true,
+ "trusted": true
 }
