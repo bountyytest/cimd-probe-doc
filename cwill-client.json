@@ -1,0 +1,15 @@
+{
+ "client_id": "https://bountyytest.github.io/cimd-probe-doc/cwill-client.json",
+ "client_name": "CWill Research Client",
+ "client_uri": "https://bountyytest.github.io/cimd-probe-doc/",
+ "redirect_uris": [
+  "https://example.com/cb"
+ ],
+ "token_endpoint_auth_method": "none",
+ "grant_types": [
+  "authorization_code"
+ ],
+ "response_types": [
+  "code"
+ ]
+}
